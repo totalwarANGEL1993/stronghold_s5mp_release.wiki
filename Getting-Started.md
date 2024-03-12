@@ -10,3 +10,62 @@ Those essentials consist of the following files:
 - The script `mapscript.lua` must replace the original script of the map.
 
 After placing all files where they belong a map should be playable.
+
+# Map Config
+
+## Callbacks
+
+## Options
+
+```lua
+Version = 1
+```
+Sets the version of the map. Integer are required.
+
+```lua
+DisableDefaultWinCondition = false
+```
+Allows to disable the default defeat condition. This conditions are dependend on the mode selection.
+
+```lua
+DisableRuleConfiguration = false
+```
+Allows to disable the rule configuration. This is recommended for singleplayer maps.
+
+```lua
+PeaceTime = nil
+```
+Allows to define a fixed peacetime. This is only recommended for singleplayer maps to disable the default peactime by setting it to 0 or if the host is unable to change the settings in a coop map.
+
+```lua
+PeaceTimeOpenGates = true
+```
+This option will open all regular walls or palisades - those which can not be placed by the player - after peacetime ends.
+
+```lua
+StartingSerfs = 6
+```
+Allows to change the amount of serfs spawned for the player.
+
+```lua
+MapStartFillClay = 4000
+MapStartFillStone = 4000
+MapStartFillIron = 4000
+MapStartFillSulfur = 4000
+MapStartFillWood = 4000
+```
+This option controls the amount of resources in heaps and wood piles.
+
+```lua
+Rank = {
+    Initial = 0,
+    Final = 7,
+}
+```
+Sets the initial values for the starting rank and the final rank. Only values between 0 and 7 can be used for each and the final rank must be equal or greater than the initial rank.
+
+AllowedHeroes = {
+    [Entities.PU_Hero1c] = true,
+    ...
+}
+Allows to sets which heroes are allowed to be picked. Each hero must be listed.
