@@ -17,6 +17,7 @@ After placing all files where they belong a map should be playable.
 
 ```lua
 OnMapStart = function()
+    UseWeatherSet("EuropeanWeatherSet");
 end
 ```
 This function is called when the map has been loaded.
