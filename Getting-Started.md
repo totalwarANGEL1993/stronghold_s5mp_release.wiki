@@ -1,4 +1,4 @@
-** The following description is only valid for version 0.7.x+!**
+**The following description is only valid for version 0.7.x+!**
 
 # Materials
 
