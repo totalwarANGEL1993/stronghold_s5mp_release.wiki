@@ -64,8 +64,10 @@ Rank = {
 ```
 Sets the initial values for the starting rank and the final rank. Only values between 0 and 7 can be used for each and the final rank must be equal or greater than the initial rank.
 
+```lua
 AllowedHeroes = {
     [Entities.PU_Hero1c] = true,
     ...
 }
+```
 Allows to sets which heroes are allowed to be picked. Each hero must be listed.
