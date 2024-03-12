@@ -72,11 +72,11 @@ StartingSerfs = 6
 Allows to change the amount of serfs spawned for the player.
 
 ```lua
-MapStartFillClay = 4000
-MapStartFillStone = 4000
-MapStartFillIron = 4000
-MapStartFillSulfur = 4000
-MapStartFillWood = 4000
+MapStartFillClay = 2000
+MapStartFillStone = 2000
+MapStartFillIron = 2000
+MapStartFillSulfur = 2000
+MapStartFillWood = 20000
 ```
 This option controls the amount of resources in heaps and wood piles.
 
