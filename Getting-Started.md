@@ -15,6 +15,30 @@ After placing all files where they belong a map should be playable.
 
 ## Callbacks
 
+```lua
+OnMapStart = function()
+end
+```
+This function is called when the map has been loaded.
+
+```lua
+OnGameStart = function()
+end
+```
+This function is called after the rules have been confirmed.
+
+```lua
+OnPeaceTimeOver = function()
+end
+```
+This function is called after the peacetime has elapsed.
+
+```lua
+OnSaveLoaded = function()
+end
+```
+This function is called after a save has been loaded. This is only relevant for singleplayer.
+
 ## Options
 
 ```lua
@@ -35,7 +59,7 @@ Allows to disable the rule configuration. This is recommended for singleplayer m
 ```lua
 PeaceTime = nil
 ```
-Allows to define a fixed peacetime. This is only recommended for singleplayer maps to disable the default peactime by setting it to 0 or if the host is unable to change the settings in a coop map.
+Allows to define a fixed peacetime. This is only recommended if the host is unable to change the settings. **In singleplayer this must be set to 0 to overwrite the default peacetime!**
 
 ```lua
 PeaceTimeOpenGates = true
