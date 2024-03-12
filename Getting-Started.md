@@ -1,3 +1,5 @@
+** The following description is only valid for version 0.7.x+!**
+
 # Materials
 
 The basic files are found in the directory `extra2/shr/maps/user/stronghold_s5mp/mapping`.
