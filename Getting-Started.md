@@ -52,7 +52,7 @@ Sets the version of the map. Integer are required.
 ```lua
 DisableDefaultWinCondition = false
 ```
-Allows to disable the default defeat condition. This conditions are dependend on the mode selection.
+Allows to disable the default defeat condition. If set, game modes can not be selected.
 
 ```lua
 DisableRuleConfiguration = false
@@ -62,7 +62,9 @@ Allows to disable the rule configuration. This is recommended for singleplayer m
 ```lua
 PeaceTime = nil
 ```
-Allows to define a fixed peacetime. This is only recommended if the host is unable to change the settings. **In singleplayer this must be set to 0 to overwrite the default peacetime!**
+Allows to define a fixed peacetime. If used, default peacetimes can not be selected.
+
+**In singleplayer this must be set to 0 to overwrite the default peacetime!**
 
 ```lua
 PeaceTimeOpenGates = true
