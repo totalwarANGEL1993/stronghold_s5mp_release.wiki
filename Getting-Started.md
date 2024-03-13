@@ -67,7 +67,7 @@ Allows to define a fixed peacetime. This is only recommended if the host is unab
 ```lua
 PeaceTimeOpenGates = true
 ```
-This option will open all regular walls or palisades - those which can not be placed by the player - after peacetime ends.
+This option will open all regular walls or palisades - those which can not be placed by the player - after peacetime ends. Gates must be named like `PTGate1`, `PTGate2` and so on.
 
 ```lua
 StartingSerfs = 6
