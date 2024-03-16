@@ -1,6 +1,6 @@
 The original animals have been hidden by the editor blacklist with the exception of the sheepdog. As a replacement, different groups of animals have been imported from Rise of an Empire.
 
-### Ambiend Animals
+# Ambiend Animals
 
 Much like the original 4, the imported animals have a version as normal ambient animal. Those will wander around as usual. The only exceptions are butterflys and seaguls which are stationary and will repeat a random idle animation.
 
@@ -55,3 +55,69 @@ The types currently available are the following:
 * `XA_WildBoar3` - Wildboar (child)
 * `XA_Zebra1` - Zebra
 
+# NPC Animals
+
+## Carnivores
+
+Much like the aggressive wolf, the animals listed below are military units.
+
+* `CU_AggressiveBear1` - Bear
+* `CU_AggressiveDog1` - Sheepdog
+* `CU_AggressiveLion1` - Lion (male)
+* `CU_AggressiveLion2` - Lion (female)
+* `CU_AggressiveTiger1` - Tiger
+* `CU_AggressiveWolf1` - Wolf (brown)
+* `CU_AggressiveWolf2` - Wolf (grey)
+* `CU_AggressiveWolf3` - Wolf (white)
+* `CU_AggressiveWolf4` - Wolf (black)
+
+## Herbivores
+
+The animals listed below functioning as normal npcs with the skin of an animal.
+
+* `CU_Cow1_Idle` - Cow (brown)
+* `CU_Cow2_Idle` - Cow (black and white)
+* `CU_Cow3_Idle` - Cow (grey and white)
+* `CU_Dromedary1_Idle` - Dromedary
+* `CU_Gazelle1_Idle` - Gazelle
+* `CU_Rabbit1_Idle` - Rabbit (brown)
+* `CU_Rabbit2_Idle` - Rabbit (grey)
+* `CU_Rabbit3_Idle` - Rabbit (black)
+* `CU_RedDeer1_Idle` - Deer
+* `CU_RedDeer2_Idle` - Doe
+* `CU_Reindeer1_Idle` - Reindeer
+* `CU_Reindeer2_Idle` - Reindeer
+* `CU_Reindeer3_Idle` - Reindeer
+* `CU_Sheep1_Idle` - Sheep (white)
+* `CU_Sheep2_Idle` - Sheep (grey)
+* `CU_Sheep3_Idle` - Sheep (black)
+* `CU_WildBoar1_Idle` - Wildboar (male)
+* `CU_WildBoar2_Idle` - Wildboar (female)
+* `CU_WildBoar3_Idle` - Wildboar (male)
+* `CU_Zebra1_Idle` - Zebra
+
+## Cadaver spawner
+
+The animals listed below also functioning as normal npcs but with the addition that they leave a corpse when they are killed.
+Corpses are named after the animals, e.g. `XD_Cadaver_Cow1`.
+
+* `CU_Cow1_CorpsDropper` - Cow (brown)
+* `CU_Cow2_CorpsDropper` - Cow (black and white)
+* `CU_Cow3_CorpsDropper` - Cow (grey and white)
+* `CU_Dromedary1_CorpsDropper` - Dromedary
+* `CU_Gazelle1_CorpsDropper` - Gazelle
+* `CU_Rabbit1_CorpsDropper` - Rabbit (brown)
+* `CU_Rabbit2_CorpsDropper` - Rabbit (grey)
+* `CU_Rabbit3_CorpsDropper` - Rabbit (black)
+* `CU_RedDeer1_CorpsDropper` - Deer
+* `CU_RedDeer2_CorpsDropper` - Doe
+* `CU_Reindeer1_CorpsDropper` - Reindeer
+* `CU_Reindeer2_CorpsDropper` - Reindeer
+* `CU_Reindeer3_CorpsDropper` - Reindeer
+* `CU_Sheep1_CorpsDropper` - Sheep (white)
+* `CU_Sheep2_CorpsDropper` - Sheep (grey)
+* `CU_Sheep3_CorpsDropper` - Sheep (black)
+* `CU_WildBoar1_CorpsDropper` - Wildboar (male)
+* `CU_WildBoar2_CorpsDropper` - Wildboar (female)
+* `CU_WildBoar3_CorpsDropper` - Wildboar (male)
+* `CU_Zebra1_CorpsDropper` - Zebra
